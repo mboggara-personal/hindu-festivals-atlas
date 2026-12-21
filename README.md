@@ -21,8 +21,6 @@ Dark theme by default, with a light toggle. Your theme choice is remembered in y
 
 `docs/index.html` is the whole atlas: one self-contained page with its data baked in, served from Cloudflare Pages (and, in parallel, GitHub Pages from the `docs/` folder). `docs/og.jpg` is the share-preview image.
 
-## Licence
+## Copyright
 
-Code: [MIT](LICENSE). Content: [CC BY-NC 4.0](LICENSE-CONTENT.md). Map data, fonts and quoted sources keep their own licences, listed in [LICENSE-CONTENT.md](LICENSE-CONTENT.md).
-
-Created by Mohan Boggara with AI assistance (Claude and ChatGPT) under his direction.
+© 2026 Mohan Boggara. All rights reserved. See [LICENSE](LICENSE). How the atlas was researched, its caveats, and the terms of the map data, fonts and quoted sources are in [DATA-NOTES.md](DATA-NOTES.md).

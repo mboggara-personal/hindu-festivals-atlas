@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.1.2 — 21 December 2026
+
+- Copyright: the atlas is now © 2026 Mohan Boggara, all rights reserved (it was MIT for code and CC BY-NC 4.0 for content). The colophon says so in one short paragraph; licence links removed. How it was made, sources and third-party terms are in DATA-NOTES.md.
+
 ## v1.1.1 — 24 November 2026
 
 - New home: https://hindu-festivals-atlas.ekaneka.org/ (Cloudflare Pages). The page's canonical address and share card point there; this GitHub Pages copy stays in parallel for now.
